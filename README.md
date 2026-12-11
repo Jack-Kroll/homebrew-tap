@@ -15,8 +15,6 @@ It needs macOS 15.4 or later.
 - Update: `brew upgrade --cask roo`
 - Remove: `brew uninstall --cask roo`, plus `--zap` to also delete its settings and website data
 
-roo is not notarized by Apple yet, so after installing, the cask takes the download's quarantine flag off. Without that, macOS refuses to open it the first time.
-
 Optional extras, installed separately:
 
 - Video downloads: `brew install yt-dlp ffmpeg deno`
